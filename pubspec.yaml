@@ -1,0 +1,30 @@
+name: Flutter_AI_Feature
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  file_picker: ^10.3.10
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  image: ^4.8.0
+  image_picker: ^1.2.1
+  syncfusion_flutter_pdf: ^32.2.7
+  tflite_flutter: ^0.12.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/mobilenet_v2_1.0_224.tflite
+    - assets/model/mobilenet_v1.tflite
+    - assets/model/labels.txt
+    - assets/policies/policies.json

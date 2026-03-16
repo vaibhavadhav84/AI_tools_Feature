@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Leave Policy",
+    "keywords": ["leave", "vacation", "paid leave", "sick leave"],
+    "roles": ["Employee", "Manager", "HR"],
+    "content": "Employees receive 24 paid leaves annually. Sick leave is 10 days and casual leave is 14 days."
+  },
+  {
+    "id": 2,
+    "title": "Work From Home Policy",
+    "keywords": ["wfh", "work from home", "remote work"],
+    "roles": ["Employee", "Manager"],
+    "content": "Employees may work from home up to 2 days per week with manager approval."
+  },
+  {
+    "id": 3,
+    "title": "Travel Policy",
+    "keywords": ["travel", "reimbursement", "business travel"],
+    "roles": ["Employee", "Manager"],
+    "content": "Employees traveling for work will receive reimbursement for transportation and hotel expenses."
+  }
+]
