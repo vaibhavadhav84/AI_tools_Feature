@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class ContextAIService {
-  final String apiKey = "AIzaSyCJN8mRUDXi7OCgmXusg_sLS_tjN0o4b9U";
+  final String apiKey = "";
 
   Future<String> askQuestion({
     required String context,
